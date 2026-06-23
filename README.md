@@ -1,34 +1,38 @@
-# 👋 Salut, moi c'est Arthy
-Je suis un type qui adore programmer ce qui me passe par la tête, de l'IOT aux sites webs.
+# 👋 Hi, I'm Arthy
 
-Énormément de projets me sont passés par la tête, j'en entamé la plupart mais rares sont ceux qui ont abouti.
-Ce qui me passionne particulièrement c'est tout ce qui peut toucher de près ou de loin au web ou qui utilise des APIs sympas.
+I'm just a french guy who loves coding whatever comes to mind, from IoT projects to web applications.
 
-je tiens à préciser que tous mes projets ne sont pas sur Github et parmi ceux qui le sont, tous ne sont pas forcément en publique.
+I've had countless project ideas over the years. I've started most of them, but only a few have ever reached the finish line.
+What I enjoy the most is anything related to the web or projects built around interesting APIs.
 
-Projets entièrement terminés: aucun, il reste toujours quelque chose à améliorer
+I'd also like to mention that not all of my projects are hosted on GitHub, and among those that are, not all of them are public.
 
-## ⚡ Projets en cours
-- Petit site de sondage (OAuth Twitch) pour l'événement Pokemon de Darkmarr29 ⚡⚡⚡
-- Site facilitant la gestion de joueurs pour des événements RP sur Minecraft ⚡⚡
-  - gestion de candidatures, de listes, de preuves pour s'assurer de la légitimité d'un ban par exemple, et gestion de serveur Discord
-- ScreenShow v2 
-  - refonte totale de [ScreenShow](https://screenshow.pierreshow.fr/infos) car fait à la va-vite, peu performant, pas super responsive, trop peu utile et énormément de failles ouvertes
+**Fully completed projects:** none; // there's always something that can be improved.
 
-## 💡 Futurs projets
+## ⚡ Current Projects
+
+- Poll website (Twitch OAuth) for Darkmarr29's Pokémon event ⚡⚡⚡
+- Website to simplify player management for Minecraft RP events ⚡⚡
+  - Player applications management, player lists, evidence storage to ensure the legitimacy of bans, and Discord server management.
+- ScreenShow v2
+  - Complete rewrite of [ScreenShow](https://screenshow.pierreshow.fr/infos). The first version was rushed, not very performant, barely responsive, lacked useful features, and contained far too many security flaws.
+
+## 💡 Future Projects
+
 - CivBot v3
-  - rendre CivBot publique et utilisable par n'importe quel serveur Discord hébergeant un événement RP Minecraft Civilisation et compatible avec le site de gestion de joueurs
-- d'autres projets qui me sont sortis de la tête
+  - Make CivBot public so it can be used by any Discord server hosting a Minecraft Civilization RP event, with compatibility for the player management website.
+- a portfolio !!!
+- Whatever new ideas pop into my head.
 
-## 🤔 Projets oubliés mais fonctionnels
-- Une base de connaissance en PgSQL (pour monsieur Papa)
-- Gestion des lumières connectées de chez moi pour appeler à table
-  - c'est une drôle d'idée mais ça fonctionne, je n'ai jamais push les nouveautés que j'ai ajoutées au projet
+## 🤔 Forgotten but Working Projects
 
-je suis persuadé d'avoir d'autres projets qui tournent pour des amis mais ça ne me revient pas (mis appart les projets pour lesquels une mise à jour arrive)
+- A PostgreSQL knowledge base (for mister dad).
+- Home smart lighting control to call everyone for dinner.
+  - Sounds like a weird idea, but it actually works. I've never pushed the latest improvements to the repository.
 
+I'm pretty sure I have a few other projects running for friends, but I can't remember them right now (except for those that already have updates planned).
 
-## 💻 Langages
+## 💻 Languages
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -37,7 +41,7 @@ je suis persuadé d'avoir d'autres projets qui tournent pour des amis mais ça n
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
-## 🚀 Backend & Bases de données
+## 🚀 Backend & Databases
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -47,7 +51,7 @@ je suis persuadé d'avoir d'autres projets qui tournent pour des amis mais ça n
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-## 🛠️ Outils
+## 🛠️ Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -58,4 +62,6 @@ je suis persuadé d'avoir d'autres projets qui tournent pour des amis mais ça n
 
 ---
 
-Merci d'être passé sur mon profil !
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ArthyStone&layout=compact&theme=dark)
+
+Thanks for stopping by!
