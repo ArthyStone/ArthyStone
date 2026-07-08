@@ -11,9 +11,8 @@ I'd also like to mention that not all of my projects are hosted on GitHub, and a
 
 ## ⚡ Current Projects
 
-- Poll website (Twitch OAuth) for Darkmarr29's Pokémon event ⚡⚡⚡
 - Website to simplify player management for Minecraft RP events ⚡⚡
-  - Player applications management, player lists, evidence storage to ensure the legitimacy of bans, and Discord server management.
+  - Player applications management, player lists, evidence storage to ensure the legitimacy of bans, and Discord server management and more.
 - ScreenShow v2
   - Complete rewrite of [ScreenShow](https://screenshow.pierreshow.fr/infos). The first version was rushed, not very performant, barely responsive, lacked useful features, and contained far too many security flaws.
 
@@ -24,11 +23,16 @@ I'd also like to mention that not all of my projects are hosted on GitHub, and a
 - a portfolio !!!
 - Whatever new ideas pop into my head.
 
-## 🤔 Forgotten but Working Projects
 
+## 👍 Recently Finished Projects
+- Poll website (Twitch OAuth) for Darkmarr29's Pokémon event ⚡⚡⚡
+
+## 🤔 Forgotten but Working Projects
 - A PostgreSQL knowledge base (for mister dad).
 - Home smart lighting control to call everyone for dinner.
   - Sounds like a weird idea, but it actually works. I've never pushed the latest improvements to the repository.
+
+
 
 I'm pretty sure I have a few other projects running for friends, but I can't remember them right now (except for those that already have updates planned).
 
