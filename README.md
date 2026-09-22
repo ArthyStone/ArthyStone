@@ -13,14 +13,16 @@ I'd also like to mention that not all of my projects are hosted on GitHub, and a
 
 - Website to simplify player management for Minecraft RP events ⚡⚡
   - Player applications management, player lists, evidence storage to ensure the legitimacy of bans, and Discord server management and more.
+(Not yet uploaded to Github, I don't actually know if I want to open source it)
 - ScreenShow v2
   - Complete rewrite of [ScreenShow](https://screenshow.pierreshow.fr/infos). The first version was rushed, not very performant, barely responsive, lacked useful features, and contained far too many security flaws.
+(This project may not be open sourced neither)
 
 ## 💡 Future Projects
 
+- a portfolio !!! (open sourced this time)
 - CivBot v3
   - Make CivBot public so it can be used by any Discord server hosting a Minecraft Civilization RP event, with compatibility for the player management website.
-- a portfolio !!!
 - Whatever new ideas pop into my head.
 
 
